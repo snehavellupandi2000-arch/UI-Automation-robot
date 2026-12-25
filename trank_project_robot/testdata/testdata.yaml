@@ -1,0 +1,5 @@
+# Optional shared test data. Add values used by your test suites.
+# Example:
+# contact:
+#   name: Test User
+#   email: test@example.com
